@@ -184,6 +184,17 @@
 | **Topics Covered**   | Hyperparameters vs Parameters, GridSearchCV, RandomizedSearchCV, Decision Tree Classifier, Random Forest Classifier, Cross-Validation, Model Optimization, Accuracy Evaluation. |
 | **Practical Work**     | Trained Decision Tree and Random Forest models, applied **GridSearchCV** and **RandomizedSearchCV** to identify the best hyperparameter combinations, evaluated model performance using cross-validation, and compared optimized models based on accuracy scores. |
 
+**Learning Highlights**
+Through this training journey, I explored data fundamentals, Python
+programming, data cleaning, exploratory data analysis, feature
+engineering, dimensionality reduction, imbalanced-data handling, anomaly
+identification, automated EDA, and supervised machine learning
+techniques.
+**Acknowledgement**
+I am grateful for the opportunity to participate in the NextGenAI
+Training Program and for the guidance and feedback received during the
+learning process.
+
 
 
 
