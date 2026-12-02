@@ -19,10 +19,19 @@
 ---
 
 ## About This Repository
+The**AI & Data Exploration Training** Repository documents my learning
+journey during the NextGenAI Training Program. It brings together
+the concepts, practical implementations, assignments, and projects
+completed throughout the training.
 
- The **AI & Data Exploration Training Repository** is a dedicated repository created to document my learning journey during the **NextGenAI Training Program**. It serves as a structured collection of the concepts, practical implementations, assignments, and projects completed throughout the training. This repository reflects my continuous progress in developing technical skills in Artificial Intelligence, Data Exploration, Machine Learning, and Generative AI.
+**This repository reflects my continuous progress in developing technical
+skills in:**
+-  Artificial Intelligence
+-  Data Exploration and Analysis
+-  Machine Learning
+-  Generative AI
+-  Python Programming
 
----
 
 ## Day 01 – Introduction to Data & AI
 
